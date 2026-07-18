@@ -1,0 +1,6 @@
+prefix/
+eof-windows/
+downloads/*
+!downloads/.gitkeep
+.eof-config
+*.zip
